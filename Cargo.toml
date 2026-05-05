@@ -1,0 +1,29 @@
+[workspace]
+members = ["."]
+
+[workspace.package]
+edition = "2024"
+license = "CC0-1.0"
+publish = false
+repository = "https://github.com/Musanif-E-Rekhta/merk-axum-middleware"
+version = "0.1.0"
+
+[workspace.dependencies]
+aide = { version = "0.15", features = ["axum"] }
+axum = { version = "0.8" }
+merk-auth = { path = "../merk-auth" }
+thiserror = { version = "2" }
+
+[package]
+edition.workspace = true
+license.workspace = true
+name = "merk-axum-middleware"
+publish.workspace = true
+repository.workspace = true
+version.workspace = true
+
+[dependencies]
+aide.workspace = true
+axum.workspace = true
+merk-auth.workspace = true
+thiserror.workspace = true
